@@ -8,6 +8,7 @@
 git add .
 git commit -m "commit message"
 ```
+* If you have more than one commit, it's generally easier to squash them (make them all one commit) before rebasing. If you want to do that, I'll show you how.
 * Pushing to GitHub
   + checkout to master -- `git checkout master`
   + make your master the same as the remote master -- `git pull origin master`
