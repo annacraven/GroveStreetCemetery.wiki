@@ -12,10 +12,10 @@ git add .
 git commit -m "commit message"
 ```
 * Pushing to GitHub
-  + checkout to master `git checkout master`
-  + make your master the same as the remote master `git pull origin master`
+  + checkout to master -- `git checkout master`
+  + make your master the same as the remote master -- `git pull origin master`
   + checkout to your branch
-  + rebase your branch onto master `git rebase master`. What is this? If master has changed while you were making changes to your branch, you need to get those changes, then add your own changes on top of it. 
+  + rebase your branch onto master -- `git rebase master`. What is this? If master has changed while you were making changes to your branch, you need to get those changes, then add your own changes on top of it. 
   + You may get some merge conflicts. Go to the file where it says there is a conflict, and resolve them. Then do
 ```
 git add .
