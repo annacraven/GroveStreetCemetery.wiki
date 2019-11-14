@@ -1,6 +1,3 @@
-* Terminology:
-  + local refers to the copy of the project that is on your computer. remote refers to the copy that is on github. We'll also refer to it as origin.
-  + you can have different versions of the project on different branches. 
 * Set Up
   + On your computer, you should have a copy of the repo. You should have one branch, `master`, on which you do not make changes. This branch should always be the same as what is on the repo. If you want to make your local `master` the same as the remote `master`, run `git pull origin master` while you are on branch master.
   + Then, create a new branch for your changes. `git checkout -b <new branch name>`.
@@ -25,6 +22,9 @@ git rebase --continue
   + `git push origin <your branch name>` **Don't push to master, never push to master.** 
   + Now your code will be on the github in a new branch, so we can all see it. When we're ready, we can merge it into master, and it will officially be part of the project.
 
+* Terminology:
+  + local refers to the copy of the project that is on your computer. remote refers to the copy that is on github. We'll also refer to it as origin.
+  + you can have different versions of the project on different branches. 
 
 * Helpful Commands
   + `git status` -- See what files have been changed
