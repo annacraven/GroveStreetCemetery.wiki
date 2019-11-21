@@ -1,6 +1,6 @@
 * Set Up
   + `git clone <the url from the repo`>
-  + go into the directory, and do `git remote add origin <the url from the repo`
+  + go into the directory, and do `git remote add origin <the url from the repo>` *you can skip this step if you're not going to push until we're all in class together.*
   + On your computer, you should have a copy of the repo. You should have one branch, `master`, on which you do not make changes. This branch should always be the same as what is on the repo. If you want to make your local `master` the same as the remote `master`, run `git pull origin master` while you are on branch master.
   + Then, create a new branch for your changes. `git checkout -b <new branch name>`.
 * Work
